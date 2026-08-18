@@ -1,0 +1,10 @@
+# Compilation binaries
+snakes_and_ladder
+snakes_and_ladder_game
+
+# OS metadata
+.DS_Store
+
+# IDE configuration
+.vscode/
+.idea/
