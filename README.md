@@ -53,4 +53,12 @@ clang++ -std=c++17 main.cpp -o snakes_and_ladder
 
 ## 📐 Design & Architecture
 
-The low-level design utilizes the **Factory Pattern** to separate the creation logic of obstacles from the board initialization. Polymorphism is heavily applied where `Board` and `Cell` components handle generic `Obstacle` abstractions instead of concrete `Snake` or `Ladder` implementations.
+The low-level design utilizes the following patterns and principles:
+
+### 1. Inheritance & Polymorphism (Strategy-like Behavior)
+Decouples board traversal logic and swaps behavior at runtime:
+* **`Obstacle`**: Abstract base class defining common obstacle traits, implemented by [Snake](file:///Users/medhansh/Desktop/snakes_and_ladder/model/Snake.h) (decreases player position) and [Ladder](file:///Users/medhansh/Desktop/snakes_and_ladder/model/Ladder.h) (increases player position) to dynamically determine player movement.
+
+### 2. Factory Pattern
+Encapsulates object creation logic:
+* **`ObstacleFactory`**: Instantiates concrete `Obstacle` subclasses (`Snake`, `Ladder`) based on `ObstacleType` to cleanly separate obstacle creation from board initialization.
