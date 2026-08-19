@@ -10,8 +10,8 @@ using namespace std;
 class Ladder : public Obstacle {
 public:
     Ladder(int head, int tail) {
-        this->head = head;
-        this->tail = tail;
+        this->head = tail;
+        this->tail = head;
     }
 
     ObstacleType getObstacleType() const override {
