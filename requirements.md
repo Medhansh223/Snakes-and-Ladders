@@ -1,33 +1,36 @@
-# Dynamic
+# Snakes and Ladders System Requirements
 
-## 1. Do we have fixed no. of snakes in our game?
+This document details the functional and design requirements of the Snakes and Ladders game.
 
-Dynamic
+---
 
-## 2. Do we have fixed no. of ladder in our game?
+## ⚙️ Dynamic Configuration
 
-Dynamic
+### 1. Do we have a fixed number of snakes in our game?
+Dynamic.
 
-## 3. Is the size of the board fixed?
+### 2. Do we have a fixed number of ladders in our game?
+Dynamic.
 
-Dynamic
+### 3. Is the size of the board fixed?
+Dynamic.
 
-## 4. Is the game played between fixed no. of players?
+### 4. Is the game played between a fixed number of players?
+Dynamic.
 
-Dynamic
+### 5. Is the number of dice fixed?
+Dynamic.
 
-## 5. Is the no. of dice fixed?
+---
 
-Dynamic
+## 🏗️ Extensibility & Customization
 
-# Extensible
+### 1. Should I assume that the game would just have snakes and ladders?
+No.
 
-## 1. Should I assume that the game would just have snakes and ladder?
+---
 
-No
+## 🚦 Scale & Traffic
 
-# High Traffic
-
-## 1. Do we need to build a system where multiple games are running simultaneously?
-
-No
+### 1. Do we need to build a system where multiple games are running simultaneously?
+No.
