@@ -26,9 +26,13 @@ private:
     }
 
     int getCol(int position) const {
-        int row = getRow(position);
+        int rowFromBottom = (position - 1) / sideLength;
         int col = (position - 1) % sideLength;
-        return (row % 2 == 0) ? sideLength - 1 - col : col;
+
+        if (rowFromBottom % 2 == 1) {
+            col = sideLength - 1 - col;
+        }
+        return col;
     }
 
     Cell* getCell(int position) const {
